@@ -1,0 +1,44 @@
+name: Problem
+description: Something does not work in the app or the gateway.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove host names, IP addresses and anything else you consider private.
+        **Never post a pairing QR code or its link**: it grants access to your sessions until it expires.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what the app shows.
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Host
+      description: macOS, or the Linux distribution and architecture.
+      placeholder: Ubuntu 24.04 aarch64
+    validations:
+      required: true
+  - type: dropdown
+    id: network
+    attributes:
+      label: Network
+      options: [Tailscale, WireGuard, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: version
+    attributes:
+      label: hmob --version and hmob status
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Gateway log
+      description: "`~/Library/Logs/hmob.log` on macOS, `journalctl --user -u hmob` on Linux."
+      render: text

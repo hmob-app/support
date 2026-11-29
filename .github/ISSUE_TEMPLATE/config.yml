@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Install guides and FAQ
+    url: https://hmob-app.github.io/support/
+    about: Setup guides for Mac and cloud servers, and answers to common questions.
