@@ -1,7 +1,7 @@
 # Hmob support
 
 Questions, bug reports and feature requests for [Hmob](https://hmob-app.github.io/),
-the iPhone app and the `hmob` gateway. Open an
+the iPhone and iPad app, the Android app (beta) and the `hmob` gateway. Open an
 [issue](https://github.com/hmob-app/support/issues/new/choose).
 
 Before posting, remove host names, IP addresses and anything else you consider
