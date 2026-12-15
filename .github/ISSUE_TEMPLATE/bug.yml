@@ -18,7 +18,7 @@ body:
     id: app
     attributes:
       label: App
-      options: [iPhone or iPad (App Store), Android (beta APK)]
+      options: [iPhone or iPad (App Store), Android (APK)]
     validations:
       required: true
   - type: input
